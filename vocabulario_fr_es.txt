@@ -1,0 +1,354 @@
+# VOCABULARIO DE APOYO FRANCÉS-ESPAÑOL
+# Cada línea: palabra francesa + TABULADOR + significado en español
+# Puedes agregar palabras siguiendo el mismo formato.
+afficher	mostrar; imprimir (salida)
+saisir	capturar; ingresar datos
+entier	entero
+entière	entera
+flottant	flotante; de punto flotante
+flottante	flotante
+chaine	cadena de caracteres (minilenguaje)
+chaîne	cadena
+chaînes	cadenas
+message	mensaje
+messages	mensajes
+variable	variable
+variables	variables
+nombre	número; cantidad
+nombres	números; cantidades
+texte	texto
+textes	textos
+valeur	valor
+valeurs	valores
+donnée	dato
+données	datos
+opérateur	operador
+opérateurs	operadores
+calcul	cálculo
+résultat	resultado
+résultats	resultados
+addition	suma
+soustraction	resta
+multiplication	multiplicación
+division	división
+print	imprimir (función de programación)
+input	capturar datos (función de programación)
+cadena	cadena de caracteres (español)
+entero	tipo entero (español)
+flotante	tipo flotante (español)
+bonjour	hola; buenos días
+bonsoir	buenas tardes; buenas noches
+bonne	buena
+bon	bueno
+salut	hola; adiós (informal)
+au revoir	adiós
+adieu	adiós (despedida definitiva)
+merci	gracias
+beaucoup	mucho
+pardon	perdón
+excusez	disculpe; disculpen
+désolé	lo siento (masculino)
+désolée	lo siento (femenino)
+oui	sí
+non	no
+bien	bien
+mal	mal
+bienvenue	bienvenido/a
+s'il	si él; si ello (según contexto)
+plaît	agrada; complace
+aujourd'hui	hoy
+demain	mañana
+hier	ayer
+maintenant	ahora
+toujours	siempre
+jamais	nunca; jamás
+parfois	a veces
+souvent	a menudo
+déjà	ya
+encore	todavía; otra vez
+je	yo
+j'	yo (contracción)
+tu	tú
+il	él; ello
+elle	ella
+nous	nosotros/as
+vous	usted; ustedes; vosotros/as
+ils	ellos
+elles	ellas
+on	uno; nosotros (uso coloquial)
+me	me
+te	te
+se	se
+moi	mí; yo
+toi	ti; tú
+lui	él; le
+leur	su; les
+le	el; lo
+la	la
+les	los; las
+un	un; uno
+une	una
+des	unos; unas; de los
+du	del; algo de
+de	de
+d'	de (contracción)
+à	a; en
+au	al
+aux	a los; a las
+en	en; de ello
+et	y
+ou	o
+mais	pero
+avec	con
+sans	sin
+pour	para; por
+par	por
+sur	sobre; encima de
+sous	debajo de
+dans	en; dentro de
+entre	entre
+chez	en casa de; donde
+avant	antes
+après	después
+très	muy
+trop	demasiado
+plus	más
+moins	menos
+aussi	también
+ici	aquí
+là	ahí; allí
+où	dónde; donde
+quand	cuándo; cuando
+comment	cómo
+pourquoi	por qué
+qui	quién; que
+que	que
+quoi	qué
+quel	qué; cuál (masculino)
+quelle	qué; cuál (femenino)
+ce	este; ese; esto
+cet	este; ese
+cette	esta; esa
+ces	estos/as; esos/as
+mon	mi (masculino)
+ma	mi (femenino)
+mes	mis
+ton	tu (masculino)
+ta	tu (femenino)
+tes	tus
+son	su (masculino)
+sa	su (femenino)
+ses	sus
+être	ser; estar
+suis	soy; estoy
+es	eres; estás
+est	es; está
+sommes	somos; estamos
+êtes	sois; están; es usted
+sont	son; están
+avoir	tener; haber
+ai	tengo; he
+as	tienes; has
+a	tiene; ha
+avons	tenemos; hemos
+avez	tienen; tenéis; han
+ont	tienen; han
+faire	hacer
+fais	hago; haces
+fait	hace; hecho
+aller	ir
+vais	voy
+vas	vas
+va	va
+allons	vamos
+allez	van; vais
+vont	van
+venir	venir
+viens	vengo; vienes
+vient	viene
+voir	ver
+vu	visto
+dire	decir
+dis	digo; dices
+dit	dice; dicho
+parler	hablar
+parle	hablo; habla
+parles	hablas
+parlons	hablamos
+parlent	hablan
+aimer	amar; gustar
+aime	amo; me gusta
+aimes	amas; te gusta
+aiment	aman; les gusta
+j'aime	me gusta; amo
+apprendre	aprender
+apprends	aprendo; aprendes
+apprend	aprende
+étudier	estudiar
+étudie	estudio; estudia
+étudient	estudian
+lire	leer
+lis	leo; lees
+lit	lee
+écrire	escribir
+écris	escribo; escribes
+écrit	escribe; escrito
+manger	comer
+mange	como; come
+manges	comes
+mangent	comen
+boire	beber
+bois	bebo; bebes
+boit	bebe
+travailler	trabajar
+travaille	trabajo; trabaja
+travaillent	trabajan
+habiter	vivir; residir
+habite	vivo; vive
+vivre	vivir
+vouloir	querer
+veux	quiero; quieres
+veut	quiere
+pouvoir	poder
+peux	puedo; puedes
+peut	puede
+devoir	deber
+dois	debo; debes
+doit	debe
+comprendre	comprender; entender
+comprends	comprendo; comprendes
+savoir	saber
+sais	sé; sabes
+prendre	tomar; coger
+donner	dar
+mettre	poner
+chercher	buscar
+trouver	encontrar
+ouvrir	abrir
+fermer	cerrar
+français	francés; idioma francés
+française	francesa
+espagnol	español
+espagnole	española
+anglais	inglés
+langue	lengua; idioma
+langues	lenguas; idiomas
+étudiant	estudiante (masculino)
+étudiante	estudiante (femenino)
+étudiants	estudiantes
+professeur	profesor/a
+professeure	profesora
+élève	alumno/a
+école	escuela
+l'école	la escuela
+université	universidad
+cours	clase; curso
+livre	libro
+livres	libros
+cahier	cuaderno
+stylo	bolígrafo
+ordinateur	computadora; ordenador
+clavier	teclado
+écran	pantalla
+programme	programa
+programmation	programación
+logiciel	software; programa informático
+informatique	informática
+réseau	red
+internet	internet
+maison	casa
+l'amour	el amor
+amour	amor
+famille	familia
+ami	amigo
+amie	amiga
+amis	amigos
+enfant	niño/a
+enfants	niños/as
+père	padre
+mère	madre
+frère	hermano
+sœur	hermana
+soeur	hermana (sin ligadura)
+homme	hombre
+femme	mujer
+personne	persona
+nom	nombre
+prénom	nombre de pila
+âge	edad
+an	año
+année	año
+jour	día
+jours	días
+semaine	semana
+mois	mes
+heure	hora
+minute	minuto
+temps	tiempo; clima
+matin	mañana (parte del día)
+midi	mediodía
+soir	tarde; noche
+nuit	noche
+ville	ciudad
+pays	país
+france	Francia
+paris	París
+wallonie	Valonia (región belga)
+aléatoire	aleatorio/a
+rue	calle
+voiture	automóvil; coche
+train	tren
+avion	avión
+eau	agua
+pain	pan
+lait	leche
+fromage	queso
+pomme	manzana
+pommes	manzanas
+chat	gato
+chats	gatos
+chien	perro
+chiens	perros
+rouge	rojo/a
+bleu	azul
+bleue	azul (femenino)
+vert	verde
+verte	verde (femenino)
+blanc	blanco
+blanche	blanca
+noir	negro
+noire	negra
+grand	grande; alto
+grande	grande; alta
+petit	pequeño
+petite	pequeña
+joli	bonito
+jolie	bonita
+heureux	feliz (masculino)
+heureuse	feliz (femenino)
+content	contento
+contente	contenta
+nouveau	nuevo
+nouvelle	nueva
+facile	fácil
+difficile	difícil
+important	importante
+possible	posible
+correct	correcto
+correcte	correcta
+faux	falso
+vrai	verdadero
+premier	primero
+première	primera
+deuxième	segundo/a
+troisième	tercero/a
+zéro	cero
+deux	dos
+trois	tres
+quatre	cuatro
+cinq	cinco
+six	seis
+sept	siete
+huit	ocho
+neuf	nueve
+dix	diez

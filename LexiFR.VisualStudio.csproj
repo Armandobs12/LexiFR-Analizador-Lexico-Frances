@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>12.0</LangVersion>
+    <AssemblyName>LexiFR</AssemblyName>
+    <RootNamespace>LexiFR.VisualStudio</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="WeCantSpell.Hunspell" Version="7.0.1" />
+  </ItemGroup>
+  <!-- Copia el vocabulario al ejecutar, para conservar las traducciones. -->
+  <ItemGroup>
+    <None Update="vocabulario_fr_es.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
